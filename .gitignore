@@ -1,0 +1,10 @@
+amcc593x-*
+amcc593x.ko
+amcc593x.mod
+amcc593x.mod.c
+amcc-udev.rules
+*.cmd
+div/
+modules.order
+Module.symvers
+*.o
